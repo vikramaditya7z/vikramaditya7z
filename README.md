@@ -1,185 +1,186 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:111111,55:26130D,100:FF4D24&height=210&section=header&text=MAKE%20IT%20MAKE%20SENSE.&fontSize=46&fontColor=F3F0E8&animation=twinkling&fontAlignY=40&desc=VIKRAMADITYA%20SINGH%20%E2%80%A2%20CS%20%40%20BITS%20PILANI%20%2728%20%E2%80%A2%20BENGALURU&descAlignY=63&descSize=15" width="100%" alt="Make It Make Sense — Vikramaditya Singh" />
-
-<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161018,55:3D182C,100:FF8FAB&height=200&section=header&text=Vikramaditya%20Singh&fontSize=46&fontColor=FFF5F7&animation=fadeIn&fontAlignY=38&desc=%E6%A1%9C%20%C2%B7%20Systems%20%C2%B7%20Quant%20Finance%20%C2%B7%20On-Device%20ML&descAlignY=60&descSize=16" width="100%" alt="Vikramaditya Singh — Sakura Header" />
 
 <a href="https://vikramaditya-dev.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=16&duration=3200&pause=1000&color=FF4D24&background=11111100&center=true&vCenter=true&multiline=true&width=760&height=74&lines=SIGNAL+%2F%2F+NOISE+%E2%80%94+DETERMINISTIC+SYSTEMS+%26+QUANT+ENGINEERING;AI+PROPOSES.+INVARIANTS+VERIFY.+MATHEMATICS+PROVES.;ARBINE+%C2%B7+MERCHANT+FINPILOT+%C2%B7+KEEPSAKE+%C2%B7+MONTE+CARLO" alt="Signal // Noise Animated Summary" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=15&duration=3200&pause=1000&color=D6336C&center=true&vCenter=true&multiline=true&width=760&height=70&lines=CS+%40+BITS+PILANI+%2728+%C2%B7+BENGALURU%2C+INDIA;WE+MAKE+SYSTEMS+VERIFIABLE.+WE+MAKE+THEM+HOLD.;FINPILOT+%C2%B7+KEEPSAKE+%C2%B7+ARBINE+%C2%B7+MONTE+CARLO" alt="Animated Summary" />
 </a>
 
 <br />
 
 <a href="https://vikramaditya-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-vikramaditya--dev.vercel.app-FF4D24?style=for-the-badge&logo=vercel&logoColor=F3F0E8" alt="Live Portfolio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FF8FAB?style=for-the-badge&logo=vercel&logoColor=161018" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/vikramaditya-singh07/">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=F3F0E8" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161018?style=for-the-badge&logo=linkedin&logoColor=FFB7C5" alt="LinkedIn" />
 </a>
 <a href="mailto:vikramadityasingh0805@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-DIRECT_TRANSMISSION-111111?style=for-the-badge&logo=gmail&logoColor=FF4D24" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-MESSAGE_ME-161018?style=for-the-badge&logo=gmail&logoColor=FF8FAB" alt="Email" />
 </a>
 <a href="https://github.com/vikramaditya7z/portfolio-self">
-  <img src="https://img.shields.io/badge/BITS_PILANI-CLASS_OF_2028-111111?style=for-the-badge&logo=academia&logoColor=FF4D24" alt="BITS Pilani Class of 2028" />
+  <img src="https://img.shields.io/badge/BITS_PILANI-CLASS_OF_2028-3D182C?style=for-the-badge&logo=academia&logoColor=FFB7C5" alt="BITS Pilani Class of 2028" />
 </a>
 
 </div>
 
 ---
 
-## `00` // SIGNAL vs. NOISE
+## 🌸 序 // ABOUT ME
 
-Computer Science undergraduate at **BITS Pilani** (`Class of 2028`), based in **Bengaluru, India** — engineering software around financial data, system failures, and edge-case verification where answers cannot be assumed.
+Computer Science undergraduate at **BITS Pilani** (`2028`), based in **Bengaluru**. I build backend, quantitative, and native macOS software designed to stay predictable when real-world edge cases break.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>⚡ FAIL-CLOSED SYSTEMS</h4>
-      <p>Separating probabilistic LLM reasoning from deterministic boolean invariant gates, idempotency enforcement, and HMAC-verified webhooks.</p>
+      <h4>⚡ DETERMINISTIC SYSTEMS</h4>
+      <p>Let AI propose ideas, but let strict code gates, idempotency checks, and verified webhooks make every final decision.</p>
     </td>
     <td width="33%" valign="top">
       <h4>📈 MARKET MICROSTRUCTURE</h4>
-      <p>Exact <code>Decimal</code> &amp; integer-cent accounting, Level-2 order-book VWAP traversal, venue fee math, and cross-exchange settlement parity.</p>
+      <p>Exact cent-level math, real order-book depth checks, exchange fee modeling, and cross-venue settlement validation.</p>
     </td>
     <td width="33%" valign="top">
-      <h4>🍎 BOUNDED ON-DEVICE ML</h4>
-      <p>Running Apple Vision &amp; Core ML natively on macOS with atomic disk persistence and strict memory ceilings under <code>1 GB RAM</code>.</p>
+      <h4>🍎 ON-DEVICE APPLE ML</h4>
+      <p>Private, fast macOS apps using Apple Vision and Core ML natively under strict local memory limits (<code>&lt; 1 GB RAM</code>).</p>
     </td>
   </tr>
 </table>
 
-> **Core Thesis:** *"If an automated system or financial model only works on clean inputs and happy paths, it isn't finished yet."*
+> **改善 · Kaizen:** *"Make it work on happy paths, then prove it still holds when everything breaks."*
 
 ---
 
-## `01` — `04` // FEATURED ENGINEERING SYSTEMS
+## ⛩️ 01 — 04 // FEATURED ENGINEERING SYSTEMS
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><code>01 // ACTIVE DEVELOPMENT</code> &nbsp;·&nbsp; <a href="https://vikramaditya-dev.vercel.app/#arbine">CASE STUDY ↗</a></p>
-      <h3>ARBINE</h3>
-      <p><b>Cross-Exchange Prediction Market Arbitrage &amp; Execution Engine</b></p>
-      <p>Integrates <b>Kalshi</b> and <b>Polymarket</b> APIs to discover equivalent event contracts, enforce deterministic settlement-equivalence rules, and prevent sub-stochastic traps before simulating execution.</p>
+      <p><code>01 // COMPLETE</code> &nbsp;·&nbsp; <a href="https://github.com/vikramaditya7z/Merchant_FinPilot">GITHUB ↗</a> &nbsp;·&nbsp; <a href="https://merchant-fin-pilot.vercel.app/">LIVE DEMO ↗</a></p>
+      <h3>🌸 MERCHANT FINPILOT</h3>
+      <p><b>Automated Payment Failure Diagnosis with Safety Guardrails</b></p>
+      <p>Finds why merchant payments fail across banks and gateways in seconds instead of 30+ minutes of manual log hunting—without letting an AI touch live money unsafely.</p>
       <ul>
-        <li><b>Strategies:</b> Binary complement, binary parity &amp; multi-outcome MECE arbitrage</li>
-        <li><b>Execution Math:</b> Level-2 order-book walking, VWAP pricing, exchange fee deductions &amp; paper-trading risk controls</li>
-        <li><b>Verification:</b> <code>1,187</code> automated tests + offline real-data replay suite</li>
+        <li><b>How it works:</b> AI suggests a fix, while strict rule checks verify every financial constraint first</li>
+        <li><b>Reliability:</b> HMAC-signed Razorpay webhooks + <code>703</code> backend &amp; <code>70</code> integration tests</li>
       </ul>
-      <p><code>Python</code> · <code>Multi-Exchange APIs</code> · <code>Decimal Arithmetic</code> · <code>L2 Order Books</code></p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>SQLite</code></p>
     </td>
     <td width="50%" valign="top">
-      <p><code>02 // COMPLETE</code> &nbsp;·&nbsp; <a href="https://github.com/vikramaditya7z/Merchant_FinPilot">GITHUB ↗</a> &nbsp;·&nbsp; <a href="https://merchant-fin-pilot.vercel.app/">LIVE DEMO ↗</a></p>
-      <h3>MERCHANT FINPILOT</h3>
-      <p><b>Payment Incident Intelligence &amp; Deterministic Verification</b></p>
-      <p>Investigates transient gateway failures across payment rails, acquirers, error codes, and regions while preventing uncontrolled financial mutations.</p>
+      <p><code>02 // COMPLETE</code> &nbsp;·&nbsp; <a href="https://github.com/vikramaditya7z/keepsake-f">GITHUB ↗</a></p>
+      <h3>🌸 KEEPSAKE</h3>
+      <p><b>Private macOS Photo Organizer Powered by Local Face AI</b></p>
+      <p>Groups recurring people across your Mac photo library completely offline—zero cloud uploads, zero external tracking, and tiny memory usage.</p>
       <ul>
-        <li><b>Architecture:</b> Gemini proposes remediation intents while a deterministic verifier &amp; policy engine independently enforce invariants</li>
-        <li><b>Webhooks:</b> Razorpay TEST integration with SHA256 HMAC verification, async processing &amp; persistent audit trails</li>
-        <li><b>Verification:</b> <code>703</code> backend tests + <code>70</code> integration tests</li>
+        <li><b>How it works:</b> Detects faces via Apple Vision, encodes 512-D embeddings in Core ML, and prevents different people in the same photo from merging</li>
+        <li><b>Benchmarks:</b> Under <code>1 GB RAM</code> across ~785 photos · <code>282</code> automated tests</li>
       </ul>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>Gemini API</code> · <code>SQLite</code></p>
+      <p><code>Swift</code> · <code>SwiftUI</code> · <code>Core ML</code> · <code>Apple Vision</code> · <code>ONNX</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><code>03 // COMPLETE</code> &nbsp;·&nbsp; <a href="https://github.com/vikramaditya7z/keepsake-f">GITHUB ↗</a></p>
-      <h3>KEEPSAKE</h3>
-      <p><b>Native macOS On-Device Face Recognition &amp; Clustering</b></p>
-      <p>Private desktop photo organization built around zero cloud exposure, local indexing, and strict memory efficiency on Apple Silicon.</p>
+      <p><code>03 // ACTIVE DEVELOPMENT</code> &nbsp;·&nbsp; <a href="https://vikramaditya-dev.vercel.app/#arbine">CASE STUDY ↗</a></p>
+      <h3>🌸 ARBINE</h3>
+      <p><b>Cross-Exchange Prediction Market Arbitrage Engine</b></p>
+      <p>Finds real price discrepancies for the same real-world event across <b>Kalshi</b> and <b>Polymarket</b> after accounting for exact contract rules, fees, and order-book depth.</p>
       <ul>
-        <li><b>ML Pipeline:</b> Apple Vision face detection + InsightFace Core ML model generating <code>512-D</code> Float32 embeddings</li>
-        <li><b>Clustering:</b> Constrained average-linkage clustering with hard <code>cannot-link</code> rules for co-occurring faces</li>
-        <li><b>Benchmarks:</b> Peak RAM observed <code>&lt; 1 GB</code> indexing ~785 photos · <code>282</code> tests (<code>280</code> pass, <code>0</code> fail)</li>
+        <li><b>How it works:</b> Matches equivalent rules, walks full Level-2 order books, and tests fills in a paper-trading simulator</li>
+        <li><b>Verification:</b> <code>1,187</code> automated tests + offline real-data replay suite</li>
       </ul>
-      <p><code>Swift</code> · <code>SwiftUI</code> · <code>Core ML</code> · <code>Apple Vision</code> · <code>Python</code> · <code>ONNX</code></p>
+      <p><code>Python</code> · <code>Multi-Exchange APIs</code> · <code>Order-Book Math</code></p>
     </td>
     <td width="50%" valign="top">
       <p><code>04 // COMPLETE</code> &nbsp;·&nbsp; <a href="https://github.com/vikramaditya7z/MonteCarloOptionPricing">GITHUB ↗</a></p>
-      <h3>MONTE CARLO OPTION PRICING</h3>
-      <p><b>Stochastic Asset Trajectories &amp; Benchmark Convergence</b></p>
-      <p>Quantitative finance simulator modeling continuous-time stock price paths via Geometric Brownian Motion and discounted risk-neutral payoffs.</p>
+      <h3>🌸 MONTE CARLO OPTION PRICING</h3>
+      <p><b>Stochastic Option Simulator &amp; Black-Scholes Verification</b></p>
+      <p>Simulates thousands of random stock price paths to price European call options and mathematically verifies that the simulation matches theory.</p>
       <ul>
-        <li><b>Methodology:</b> Vectorized NumPy trajectory generation for European call option pricing</li>
-        <li><b>Convergence:</b> Empirical mean (<code>$6.0199</code>) converges to analytical Black-Scholes (<code>$6.0200</code>) within <code>0.0001</code> delta at <code>N = 100,000</code></li>
+        <li><b>How it works:</b> Vectorized Geometric Brownian Motion with risk-neutral discounting</li>
+        <li><b>Precision:</b> Converges to analytical Black-Scholes within <code>0.0001</code> at <code>100,000</code> runs</li>
       </ul>
-      <p><code>Python</code> · <code>NumPy</code> · <code>Matplotlib</code></p>
+      <p><code>Python</code> · <code>Matplotlib</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## `05` // TECHNICAL ARCHITECTURE & STACK
+## 🛠️ 技 // TECH STACK
 
 <div align="center">
 
-#### Languages
+**Languages**
+<br />
 <img src="https://skillicons.dev/icons?i=py,swift,ts,js,java,mysql&theme=dark" alt="Python, Swift, TypeScript, JavaScript, Java, SQL" />
 
-#### Frameworks & Backend
+<br /><br />
+
+**Frameworks &amp; Backend**
+<br />
 <img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,express&theme=dark" alt="FastAPI, React, Node.js, Express" />
 
-#### Databases, Cloud & Developer Tooling
+<br /><br />
+
+**Databases, Cloud &amp; Developer Tooling**
+<br />
 <img src="https://skillicons.dev/icons?i=sqlite,mongodb,firebase,apple,git,github,linux,vscode,vercel&theme=dark" alt="SQLite, MongoDB, Firestore, Apple, Git, GitHub, Linux, VS Code, Vercel" />
 
 <br /><br />
 
-#### ML, Apple Ecosystem & Quant Tooling
-<img src="https://img.shields.io/badge/Core_ML-111111?style=for-the-badge&logo=apple&logoColor=FF4D24" alt="Core ML" />
-<img src="https://img.shields.io/badge/Apple_Vision-111111?style=for-the-badge&logo=apple&logoColor=F3F0E8" alt="Apple Vision" />
-<img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=FF4D24" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-111111?style=for-the-badge&logo=python&logoColor=F3F0E8" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/ONNX-111111?style=for-the-badge&logo=onnx&logoColor=FF4D24" alt="ONNX" />
-<img src="https://img.shields.io/badge/PyInstaller-111111?style=for-the-badge&logo=python&logoColor=F3F0E8" alt="PyInstaller" />
-<img src="https://img.shields.io/badge/Gemini_API-111111?style=for-the-badge&logo=google&logoColor=FF4D24" alt="Gemini API" />
-
-</div>
-
----
-
-## `06` // VERIFICATION MATRIX & DEEP DIVES
-
-<div align="center">
-
-| System | Invariant Enforced | Proof Mechanism |
-| :--- | :--- | :--- |
-| **Arbine** | Settlement equivalence &amp; strictly positive net edge after L2 fees | Offline real-data replay + `1,187` automated tests |
-| **Merchant FinPilot** | Zero unauthorized financial mutations by LLM reasoning | Deterministic policy gate + `773` backend/integration tests |
-| **KeepSake** | Distinct faces in the same frame never merge into one cluster | Hard `cannot-link` hierarchical constraint + `282` tests |
-| **Monte Carlo** | Simulated risk-neutral expectation matches closed-form pricing | Vectorized `N = 100k` Black-Scholes convergence delta (`0.0001`) |
-
+**Apple ML &amp; Visualization**
 <br />
-
-| ⚙️ Systems &amp; Correctness | 📊 Quant &amp; Market Microstructure | 🍎 Native &amp; On-Device ML |
-| :--- | :--- | :--- |
-| Fail-closed agentic boundaries | Prediction market settlement parity | Apple Vision + Core ML inference |
-| Idempotent webhook pipelines | Level-2 depth walking &amp; VWAP math | ONNX-to-Core ML model packaging |
-| Atomic state &amp; journal persistence | Venue quadratic &amp; dynamic fee curves | Constrained clustering &amp; RAM bounds |
+<img src="https://img.shields.io/badge/Core_ML-161018?style=for-the-badge&logo=apple&logoColor=FFB7C5" alt="Core ML" />
+<img src="https://img.shields.io/badge/Apple_Vision-161018?style=for-the-badge&logo=apple&logoColor=FF8FAB" alt="Apple Vision" />
+<img src="https://img.shields.io/badge/ONNX-161018?style=for-the-badge&logo=onnx&logoColor=FFB7C5" alt="ONNX" />
+<img src="https://img.shields.io/badge/Matplotlib-161018?style=for-the-badge&logo=python&logoColor=FF8FAB" alt="Matplotlib" />
 
 </div>
 
 ---
 
-## `07` // GITHUB ANALYTICS
+## 🧪 証 // VERIFICATION &amp; DEEP DIVES
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=vikramaditya7z&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=111111&title_color=FF4D24&text_color=F3F0E8&icon_color=FF4D24&border_color=3A3834" alt="Vikramaditya GitHub Stats" />
-&nbsp;
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikramaditya7z&layout=compact&langs_count=6&bg_color=111111&title_color=FF4D24&text_color=F3F0E8&border_color=3A3834" alt="Top Languages" />
-
-<br /><br />
-
-<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vikramaditya7z&theme=github_dark" alt="GitHub Contribution Timeline" />
-&nbsp;
-<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vikramaditya7z&theme=github_dark&utcOffset=5.5" alt="Commits by Hour (IST)" />
+| System | Core Safety Rule | Verified By |
+| :--- | :--- | :--- |
+| **Merchant FinPilot** | AI cannot mutate balances or bypass policy caps | Deterministic verifier + `773` tests |
+| **KeepSake** | Two faces in the same photo can never merge | Hard `cannot-link` clustering + `282` tests |
+| **Arbine** | Never pair ambiguous markets or unverified fees | Settlement rules + `1,187` tests |
+| **Monte Carlo** | Simulated option price must match closed-form math | `100k`-path Black-Scholes convergence check |
 
 </div>
 
 ---
 
-## `08` // BEYOND CODE
+## 📊 録 // GITHUB ANALYTICS
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="52%">
+      <img height="168" src="https://github-readme-stats.vercel.app/api?username=vikramaditya7z&show_icons=true&hide_rank=true&bg_color=1A1421&title_color=FFB7C5&text_color=FFF5F7&icon_color=FF8FAB&border_color=4A2538" alt="GitHub Stats" />
+    </td>
+    <td align="center" width="48%">
+      <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikramaditya7z&layout=compact&langs_count=6&bg_color=1A1421&title_color=FFB7C5&text_color=FFF5F7&border_color=4A2538" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vikramaditya7z&theme=dracula" alt="Contribution Timeline" />
+    </td>
+    <td align="center">
+      <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vikramaditya7z&theme=dracula&utcOffset=5.5" alt="Commits by Hour IST" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 🎸 余白 // BEYOND CODE
 
 <div align="center">
 
@@ -195,16 +196,14 @@ Computer Science undergraduate at **BITS Pilani** (`Class of 2028`), based in **
 
 <div align="center">
 
-### `MAKE IT MAKE SENSE.`
+### 🌸 縁 // LET'S CONNECT
 
-Open to conversations on **backend engineering**, **systems verification**, **quantitative finance**, and **software engineering internships**.
+Open to conversations on **backend engineering**, **systems verification**, **quantitative finance**, and **software internships**.
 
-<a href="https://vikramaditya-dev.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FF4D24?style=flat-square" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/vikramaditya-singh07/"><img src="https://img.shields.io/badge/LINKEDIN-VIKRAMADITYA-111111?style=flat-square&logo=linkedin&logoColor=F3F0E8" alt="LinkedIn" /></a>
-<a href="mailto:vikramadityasingh0805@gmail.com"><img src="https://img.shields.io/badge/EMAIL-vikramadityasingh0805%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=FF4D24" alt="Email" /></a>
+<a href="https://vikramaditya-dev.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FF8FAB?style=flat-square" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/vikramaditya-singh07/"><img src="https://img.shields.io/badge/LINKEDIN-VIKRAMADITYA-161018?style=flat-square&logo=linkedin&logoColor=FFB7C5" alt="LinkedIn" /></a>
+<a href="mailto:vikramadityasingh0805@gmail.com"><img src="https://img.shields.io/badge/EMAIL-vikramadityasingh0805%40gmail.com-161018?style=flat-square&logo=gmail&logoColor=FF8FAB" alt="Email" /></a>
 
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:111111,60:1C120E,100:FF4D24&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161018,55:3D182C,100:FF8FAB&height=95&section=footer" width="100%" alt="Sakura Footer Wave" />
 
 </div>
